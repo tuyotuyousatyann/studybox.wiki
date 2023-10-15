@@ -1,1 +1,1 @@
-Welcome to the studybox wiki!
+主に、エラー解決記事を公開します。
